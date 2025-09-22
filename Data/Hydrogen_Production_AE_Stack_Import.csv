@@ -1,0 +1,23 @@
+﻿Activity database;Activity code;Activity name;Activity unit;Activity type;Exchange database;Exchange input;Exchange amount;Exchange unit;Exchange type;Exchange uncertainty type;Exchange loc;Exchange scale;Exchange negative;Notes
+H2_Stack_DB;H2_Stack;H2_Stack;kilogram;process;H2_Stack_DB;H2_Stack;7;kilogram;production;;;;;
+H2_Stack_DB;H2_Stack;H2_Stack;kilogram;process;H2_Stack_DB;AE: chromium steel 18/8;1;kilogram;technosphere;;;;;
+H2_Stack_DB;H2_Stack;H2_Stack;kilogram;process;H2_Stack_DB;AE: unalloyed steel;1;kilogram;technosphere;;;;;
+H2_Stack_DB;H2_Stack;H2_Stack;kilogram;process;H2_Stack_DB;AE: Copper Cathode;1;kilogram;technosphere;;;;;
+H2_Stack_DB;H2_Stack;H2_Stack;kilogram;process;H2_Stack_DB;AE: Nickel;1;kilogram;technosphere;;;;;
+H2_Stack_DB;H2_Stack;H2_Stack;kilogram;process;H2_Stack_DB;AE: Platinum;1;kilogram;technosphere;;;;;
+H2_Stack_DB;H2_Stack;H2_Stack;kilogram;process;H2_Stack_DB;AE: Diesel;1;kilogram;technosphere;;;;;
+H2_Stack_DB;H2_Stack;H2_Stack;kilogram;process;H2_Stack_DB;AE: KOH;1;kilogram;technosphere;;;;;
+H2_Stack_DB;AE: chromium steel 18/8;AE: chromium steel 18/8;kilogram;process;H2_Stack_DB;AE: chromium steel 18/8;1;kilogram;production;;;;;
+H2_Stack_DB;AE: chromium steel 18/8;AE: chromium steel 18/8;kilogram;process;ecoinvent36;39bcd90f410f49f83e9e846ca5fbdbce;1;kilogram;technosphere;;;;;
+H2_Stack_DB;AE: unalloyed steel;AE: unalloyed steel;kilogram;process;H2_Stack_DB;AE: unalloyed steel;1;kilogram;production;;;;;
+H2_Stack_DB;AE: unalloyed steel;AE: unalloyed steel;kilogram;process;ecoinvent36;d8184c6123c416d393855726d58eecab;1;kilogram;technosphere;;;;;
+H2_Stack_DB;AE: Copper Cathode;AE: Copper Cathode;kilogram;process;H2_Stack_DB;AE: Copper Cathode;1;kilogram;production;;;;;
+H2_Stack_DB;AE: Copper Cathode;AE: Copper Cathode;kilogram;process;ecoinvent36;b709278ae062ed838b9696070e73512e;1;kilogram;technosphere;;;;;
+H2_Stack_DB;AE: Nickel;AE: Nickel;kilogram;process;H2_Stack_DB;AE: Nickel;1;kilogram;production;;;;;
+H2_Stack_DB;AE: Nickel;AE: Nickel;kilogram;process;ecoinvent36;80a8d3e2a68420560e12972e99ccbf23;1;kilogram;technosphere;;;;;
+H2_Stack_DB;AE: Platinum;AE: Platinum;kilogram;process;H2_Stack_DB;AE: Platinum;1;kilogram;production;;;;;
+H2_Stack_DB;AE: Platinum;AE: Platinum;kilogram;process;ecoinvent36;a94d795dd37e20aa14ecfefc411a08f2;1;kilogram;technosphere;;;;;
+H2_Stack_DB;AE: Diesel;AE: Diesel;kilogram;process;H2_Stack_DB;AE: Diesel;1;kilogram;production;;;;;
+H2_Stack_DB;AE: Diesel;AE: Diesel;kilogram;process;ecoinvent36;77d86cd9331a1a2c87b9fcef7ae20cbb;1;kilogram;technosphere;;;;;
+H2_Stack_DB;AE: KOH;AE: KOH;kilogram;process;H2_Stack_DB;AE: KOH;1;kilogram;production;;;;;
+H2_Stack_DB;AE: KOH;AE: KOH;kilogram;process;ecoinvent36;edad37167aff7c5cf9d5611976cd584d;1;kilogram;technosphere;;;;;

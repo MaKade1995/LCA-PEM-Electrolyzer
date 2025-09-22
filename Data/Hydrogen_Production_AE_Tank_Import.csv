@@ -1,0 +1,8 @@
+﻿Activity database;Activity code;Activity name;Activity unit;Activity type;Exchange database;Exchange input;Exchange amount;Exchange unit;Exchange type;Exchange uncertainty type;Exchange loc;Exchange scale;Exchange negative;Notes
+H2_Tank_DB;H2_Tank;H2_Tank;kilogram;process;H2_Tank_DB;H2_Tank;2;kilogram;production;;;;;
+H2_Tank_DB;H2_Tank;H2_Tank;kilogram;process;H2_Tank_DB;Tank: chromium steel 18/8;1;kilogram;technosphere;;;;;
+H2_Tank_DB;H2_Tank;H2_Tank;kilogram;process;H2_Tank_DB;Tank: Diesel;1;kilogram;technosphere;;;;;
+H2_Tank_DB;Tank: chromium steel 18/8;Tank: chromium steel 18/8;kilogram;process;H2_Tank_DB;Tank: chromium steel 18/8;1;kilogram;production;;;;;
+H2_Tank_DB;Tank: chromium steel 18/8;Tank: chromium steel 18/8;kilogram;process;ecoinvent36;39bcd90f410f49f83e9e846ca5fbdbce;1;kilogram;technosphere;;;;;
+H2_Tank_DB;Tank: Diesel;Tank: Diesel;kilogram;process;H2_Tank_DB;Tank: Diesel;1;kilogram;production;;;;;
+H2_Tank_DB;Tank: Diesel;Tank: Diesel;kilogram;process;ecoinvent36;77d86cd9331a1a2c87b9fcef7ae20cbb;1;kilogram;technosphere;;;;;
